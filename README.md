@@ -70,3 +70,10 @@ When opening a PR:
 - Plugin guidelines: https://docs.obsidian.md/Plugins/Releasing/Plugin+guidelines
 - Submit plugin: https://docs.obsidian.md/Plugins/Releasing/Submit+your+plugin
 - flash.nvim: https://github.com/folke/flash.nvim
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-18
